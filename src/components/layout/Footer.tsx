@@ -61,96 +61,6 @@ export const Footer: React.FC = () => {
             <span>•</span>
 
             <Link
-              to="/finishing/materials"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <Wrench className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'دليل الخامات' : 'Materials Guide'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
-              to="/glossary"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <BookOpen className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'القاموس' : 'Glossary'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
-              to="/faqs"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <HelpCircle className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'الأسئلة الشائعة' : 'FAQs'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
-              to="/calculators"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <Calculator className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? '20 حاسبة ذكية' : '20 Calculators'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
-              to="/my/budget"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <Wallet className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'ميزانية الزواج' : 'Wedding Budget'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
-              to="/early-start"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <Compass className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'البداية المبكرة' : 'Early Start'}</span>
-            </Link>
-
-            <span>•</span>
-
-
-
-            <Link
-              to="/journey"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <ListTodo className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'مخطط الرحلة' : 'Journey'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
-              to="/discover"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <MapPin className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'دليل المحافظات' : 'Egypt Locations'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
               to="/products"
               onClick={scrollTop}
               className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
@@ -201,39 +111,6 @@ export const Footer: React.FC = () => {
             >
               <Briefcase className="w-3.5 h-3.5 text-[#D91B3E]" />
               <span>{language === 'ar' ? 'بوابة الشركاء' : 'Vendor Portal'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
-              to="/real-weddings"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <Heart className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'قصص الزفاف الحقيقية' : 'Real Weddings'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
-              to="/community"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <HelpCircle className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'منتدى المجتمع' : 'Community Q&A'}</span>
-            </Link>
-
-            <span>•</span>
-
-            <Link
-              to="/home-care"
-              onClick={scrollTop}
-              className="hover:text-[#D91B3E] transition flex items-center gap-1.5"
-            >
-              <Wrench className="w-3.5 h-3.5 text-[#D91B3E]" />
-              <span>{language === 'ar' ? 'النقل والصيانة بعد الزواج' : 'Post-Marriage Care'}</span>
             </Link>
           </div>
 

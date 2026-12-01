@@ -177,70 +177,6 @@ export const SplashHome: React.FC = () => {
         {/* Clean Ecosystem Discovery Links */}
         <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 pt-2">
           <Link
-            to="/early-start"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            data-testid="home-discovery-early-start"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF7F2] hover:bg-[#FDE8ED] text-[#2A1D20] hover:text-[#D91B3E] border border-[#D91B3E]/15 text-xs font-bold transition shadow-xs"
-          >
-            <Compass className="w-3.5 h-3.5 text-[#D91B3E]" />
-            <span>
-              {language === 'ar' ? 'البداية المبكرة وصندوق المستقبل' : 'Early Start & Future Fund'}
-            </span>
-          </Link>
-
-          <Link
-            to="/journey"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            data-testid="home-discovery-journey"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF7F2] hover:bg-[#FDE8ED] text-[#2A1D20] hover:text-[#D91B3E] border border-[#D91B3E]/15 text-xs font-bold transition shadow-xs"
-          >
-            <ListTodo className="w-3.5 h-3.5 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'مخطط رحلة الزواج' : 'Wedding Journey'}</span>
-          </Link>
-
-          <Link
-            to="/encyclopedia"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF7F2] hover:bg-[#FDE8ED] text-[#2A1D20] hover:text-[#D91B3E] border border-[#D91B3E]/15 text-xs font-bold transition shadow-xs"
-          >
-            <BookOpen className="w-3.5 h-3.5 text-[#D91B3E]" />
-            <span>
-              {language === 'ar' ? 'موسوعة التشطيب والتجهيز' : 'Home & Marriage Encyclopedia'}
-            </span>
-          </Link>
-
-          <Link
-            to="/discover"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF7F2] hover:bg-[#FDE8ED] text-[#2A1D20] hover:text-[#D91B3E] border border-[#D91B3E]/15 text-xs font-bold transition shadow-xs"
-          >
-            <MapPin className="w-3.5 h-3.5 text-[#D91B3E]" />
-            <span>
-              {language === 'ar' ? 'دليل المحافظات والأسعار' : 'Discover Egypt Locations'}
-            </span>
-          </Link>
-
-          <Link
-            to="/calculators"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            data-testid="home-discovery-calculators"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FDE8ED] hover:bg-[#D91B3E] text-[#D91B3E] hover:text-white border border-[#D91B3E]/25 text-xs font-bold transition shadow-xs"
-          >
-            <Calculator className="w-3.5 h-3.5" />
-            <span>{language === 'ar' ? '20 حاسبة ذكية' : '20 Smart Calculators'}</span>
-          </Link>
-
-          <Link
-            to="/my/budget"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            data-testid="home-discovery-budget"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF7F2] hover:bg-[#FDE8ED] text-[#2A1D20] hover:text-[#D91B3E] border border-[#D91B3E]/15 text-xs font-bold transition shadow-xs"
-          >
-            <Wallet className="w-3.5 h-3.5 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'مدير ميزانية الزواج' : 'Wedding Budget Manager'}</span>
-          </Link>
-
-          <Link
             to="/installments"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF7F2] hover:bg-[#FDE8ED] text-[#2A1D20] hover:text-[#D91B3E] border border-[#D91B3E]/15 text-xs font-bold transition shadow-xs"
@@ -287,36 +223,6 @@ export const SplashHome: React.FC = () => {
           >
             <BadgeCheck className="w-3.5 h-3.5 text-[#D91B3E]" />
             <span>{language === 'ar' ? 'بوابة الشركاء التجاريين' : 'Vendor Partner Portal'}</span>
-          </Link>
-
-          <Link
-            to="/real-weddings"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            data-testid="home-discovery-stories"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF7F2] hover:bg-[#FDE8ED] text-[#2A1D20] hover:text-[#D91B3E] border border-[#D91B3E]/15 text-xs font-bold transition shadow-xs"
-          >
-            <Heart className="w-3.5 h-3.5 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'قصص زفاف بميزانيات حقيقية' : 'Real Wedding Budgets'}</span>
-          </Link>
-
-          <Link
-            to="/community"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            data-testid="home-discovery-community"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF7F2] hover:bg-[#FDE8ED] text-[#2A1D20] hover:text-[#D91B3E] border border-[#D91B3E]/15 text-xs font-bold transition shadow-xs"
-          >
-            <BookOpen className="w-3.5 h-3.5 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'منتدى الأسئلة والخبراء' : 'Community Q&A'}</span>
-          </Link>
-
-          <Link
-            to="/home-care"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            data-testid="home-discovery-home-care"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FAF7F2] hover:bg-[#FDE8ED] text-[#2A1D20] hover:text-[#D91B3E] border border-[#D91B3E]/15 text-xs font-bold transition shadow-xs"
-          >
-            <Wrench className="w-3.5 h-3.5 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'شركات النقل والصيانة بعد الزواج' : 'Moving & Home Care'}</span>
           </Link>
         </div>
       </div>

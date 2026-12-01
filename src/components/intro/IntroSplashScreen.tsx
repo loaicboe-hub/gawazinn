@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useApp } from '../../context/AppContext';
-import { Heart, Sparkles, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Heart, Sparkles, ChevronLeft, ChevronRight, Building2, Briefcase } from 'lucide-react';
 
 interface IntroSplashScreenProps {
   onComplete?: () => void;
@@ -12,6 +13,7 @@ export const IntroSplashScreen: React.FC<IntroSplashScreenProps> = ({
   forceShow = false,
 }) => {
   const { language, dir } = useApp();
+  const navigate = useNavigate();
   const ArrowIcon = dir === 'rtl' ? ChevronLeft : ChevronRight;
 
   const [isVisible, setIsVisible] = useState(() => {
@@ -157,11 +159,68 @@ export const IntroSplashScreen: React.FC<IntroSplashScreenProps> = ({
           </span>
         </div>
 
-        <p className="mt-5 sm:mt-7 text-xs sm:text-base font-semibold text-rose-100/90 tracking-wide max-w-lg drop-shadow-md animate-fade-in-up-delay">
+        <p className="mt-4 sm:mt-6 text-xs sm:text-base font-semibold text-rose-100/90 tracking-wide max-w-lg drop-shadow-md animate-fade-in-up-delay">
           {language === 'ar'
             ? 'من أول الشقة.. لحد ليلة العمر.'
             : 'From Apartment Keys.. To Your Dream Wedding.'}
         </p>
+
+        {/* 4 Main Categories */}
+        <div className="mt-6 sm:mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 w-full max-w-3xl animate-fade-in-up-delay">
+          {[
+            {
+              key: 'finishing',
+              to: '/finishing',
+              num: '01',
+              titleAr: 'تشطيب الشقة',
+              titleEn: 'Finishing',
+              icon: <Building2 className="w-5 h-5 text-rose-200" />,
+            },
+            {
+              key: 'groom',
+              to: '/groom',
+              num: '02',
+              titleAr: 'جهاز العريس',
+              titleEn: 'Groom',
+              icon: <Briefcase className="w-5 h-5 text-rose-200" />,
+            },
+            {
+              key: 'bride',
+              to: '/bride',
+              num: '03',
+              titleAr: 'جهاز العروسة',
+              titleEn: 'Bride',
+              icon: <Sparkles className="w-5 h-5 text-rose-200" />,
+            },
+            {
+              key: 'wedding',
+              to: '/wedding',
+              num: '04',
+              titleAr: 'فرحي',
+              titleEn: 'Wedding',
+              icon: <Heart className="w-5 h-5 text-rose-200" />,
+            },
+          ].map((cat) => (
+            <button
+              key={cat.key}
+              type="button"
+              onClick={() => {
+                dismiss();
+                navigate(cat.to);
+              }}
+              data-testid={`intro-category-${cat.key}`}
+              className="group flex flex-col items-center justify-center gap-2 p-3.5 sm:p-4 rounded-2xl bg-white/10 hover:bg-[#D91B3E]/85 backdrop-blur-md border border-white/20 hover:border-white/50 text-white transition-all duration-300 hover:-translate-y-1 shadow-lg cursor-pointer"
+            >
+              <div className="flex items-center justify-between w-full text-[10px] font-black text-rose-200/80">
+                <span>{cat.num}</span>
+                {cat.icon}
+              </div>
+              <span className="text-xs sm:text-sm font-black tracking-wide">
+                {language === 'ar' ? cat.titleAr : cat.titleEn}
+              </span>
+            </button>
+          ))}
+        </div>
       </div>
 
       {/* Bottom Footer: 8-Second Animated Progress Bar */}

@@ -76,20 +76,6 @@ export const Header: React.FC<{ onOpenCart: () => void }> = ({ onOpenCart }) => 
       labelEn: 'Wedding',
       icon: <Heart className="w-4 h-4 shrink-0" />,
     },
-    {
-      key: 'encyclopedia',
-      to: '/encyclopedia',
-      labelAr: 'الموسوعة',
-      labelEn: 'Encyclopedia',
-      icon: <BookOpen className="w-4 h-4 shrink-0" />,
-    },
-    {
-      key: 'calculators',
-      to: '/calculators',
-      labelAr: 'الحاسبات',
-      labelEn: 'Calculators',
-      icon: <Calculator className="w-4 h-4 shrink-0" />,
-    },
   ];
 
   const closeMenus = () => {
@@ -234,39 +220,6 @@ export const Header: React.FC<{ onOpenCart: () => void }> = ({ onOpenCart }) => 
 
 
                     <Link
-                      to="/journey"
-                      onClick={closeMenus}
-                      className="w-full px-4 py-2 text-start text-xs text-gray-700 hover:bg-[#FDE8ED] hover:text-[#D91B3E] font-medium flex items-center gap-2"
-                    >
-                      <ListTodo className="w-3.5 h-3.5 text-[#D91B3E]" />
-                      <span>
-                        {language === 'ar' ? 'مخطط رحلة الزواج' : 'Wedding Journey Planner'}
-                      </span>
-                    </Link>
-
-                    <Link
-                      to="/my/future-fund"
-                      onClick={closeMenus}
-                      className="w-full px-4 py-2 text-start text-xs text-gray-700 hover:bg-[#FDE8ED] hover:text-[#D91B3E] font-medium flex items-center gap-2"
-                    >
-                      <Compass className="w-3.5 h-3.5 text-[#D91B3E]" />
-                      <span>
-                        {language === 'ar' ? 'البداية المبكرة وصندوق مستقبلي' : 'Early Start & Future Fund'}
-                      </span>
-                    </Link>
-
-                    <Link
-                      to="/my/budget"
-                      onClick={closeMenus}
-                      className="w-full px-4 py-2 text-start text-xs text-gray-700 hover:bg-[#FDE8ED] hover:text-[#D91B3E] font-medium flex items-center gap-2"
-                    >
-                      <Wallet className="w-3.5 h-3.5 text-[#D91B3E]" />
-                      <span>
-                        {language === 'ar' ? 'مدير ميزانية الزواج' : 'Wedding Budget Manager'}
-                      </span>
-                    </Link>
-
-                    <Link
                       to="/my/shopping-lists"
                       onClick={closeMenus}
                       className="w-full px-4 py-2 text-start text-xs text-gray-700 hover:bg-[#FDE8ED] hover:text-[#D91B3E] font-medium flex items-center gap-2"
@@ -275,15 +228,6 @@ export const Header: React.FC<{ onOpenCart: () => void }> = ({ onOpenCart }) => 
                       <span>
                         {language === 'ar' ? 'سلال المشتريات وتنبيهات الأسعار' : 'Shopping Baskets & Alerts'}
                       </span>
-                    </Link>
-
-                    <Link
-                      to="/calculators"
-                      onClick={closeMenus}
-                      className="w-full px-4 py-2 text-start text-xs text-gray-700 hover:bg-[#FDE8ED] hover:text-[#D91B3E] font-medium flex items-center gap-2"
-                    >
-                      <Calculator className="w-3.5 h-3.5 text-[#D91B3E]" />
-                      <span>{language === 'ar' ? '20 حاسبة ذكية' : '20 Smart Calculators'}</span>
                     </Link>
 
                     <Link
@@ -379,30 +323,6 @@ export const Header: React.FC<{ onOpenCart: () => void }> = ({ onOpenCart }) => 
           ))}
 
           <Link
-            to="/journey"
-            onClick={closeMenus}
-            className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs font-bold text-gray-700 hover:bg-[#FDE8ED]"
-          >
-            <ListTodo className="w-4 h-4 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'مخطط رحلة الزواج' : 'Wedding Journey Planner'}</span>
-          </Link>
-          <Link
-            to="/early-start"
-            onClick={closeMenus}
-            className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs font-bold text-[#D91B3E] bg-[#FFF8F9] hover:bg-[#FDE8ED]"
-          >
-            <Compass className="w-4 h-4 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'البداية المبكرة وصندوق المستقبل' : 'Early Start & Future Fund'}</span>
-          </Link>
-          <Link
-            to="/my/budget"
-            onClick={closeMenus}
-            className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs font-bold text-[#D91B3E] bg-[#FDE8ED]/70 hover:bg-[#FDE8ED]"
-          >
-            <Wallet className="w-4 h-4 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'مدير ميزانية الزواج' : 'Wedding Budget Manager'}</span>
-          </Link>
-          <Link
             to="/products"
             onClick={closeMenus}
             className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs font-bold text-gray-700 hover:bg-[#FDE8ED]"
@@ -417,30 +337,6 @@ export const Header: React.FC<{ onOpenCart: () => void }> = ({ onOpenCart }) => 
           >
             <Store className="w-4 h-4 text-[#D91B3E]" />
             <span>{language === 'ar' ? 'دليل الشركاء والموردين (17 تصنيفاً)' : 'Vendors Directory'}</span>
-          </Link>
-          <Link
-            to="/real-weddings"
-            onClick={closeMenus}
-            className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs font-bold text-gray-700 hover:bg-[#FDE8ED]"
-          >
-            <Heart className="w-4 h-4 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'قصص الزفاف والميزانيات' : 'Real Weddings & Budgets'}</span>
-          </Link>
-          <Link
-            to="/community"
-            onClick={closeMenus}
-            className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs font-bold text-gray-700 hover:bg-[#FDE8ED]"
-          >
-            <HelpCircle className="w-4 h-4 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'منتدى الأسئلة والخبراء' : 'Community Q&A'}</span>
-          </Link>
-          <Link
-            to="/home-care"
-            onClick={closeMenus}
-            className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-xs font-bold text-gray-700 hover:bg-[#FDE8ED]"
-          >
-            <Wrench className="w-4 h-4 text-[#D91B3E]" />
-            <span>{language === 'ar' ? 'دليل النقل والصيانة بعد الزواج' : 'Moving & Home Care Directory'}</span>
           </Link>
           <Link
             to="/vendor"

@@ -282,47 +282,12 @@ export const CustomerPortalView: React.FC<{ onOpenCart: () => void }> = ({ onOpe
                   </Link>
 
                   <Link
-                    to="/my/journey"
-                    data-testid="portal-open-journey-link"
-                    className="w-full px-3.5 py-2 rounded-xl text-xs font-bold text-gray-700 hover:bg-rose-50 hover:text-[#D91B3E] transition flex items-center gap-2.5"
-                  >
-                    <ListTodo className="w-4 h-4 text-[#D91B3E] shrink-0" />
-                    <span className="truncate">{language === 'ar' ? 'مخطط الرحلة' : 'Journey Planner'}</span>
-                  </Link>
-
-                  <Link
-                    to="/my/future-fund"
-                    data-testid="portal-open-future-fund-link"
-                    className="w-full px-3.5 py-2 rounded-xl text-xs font-bold text-gray-700 hover:bg-rose-50 hover:text-[#D91B3E] transition flex items-center gap-2.5"
-                  >
-                    <Compass className="w-4 h-4 text-[#D91B3E] shrink-0" />
-                    <span className="truncate">{language === 'ar' ? 'صندوق مستقبلي' : 'My Future Fund'}</span>
-                  </Link>
-
-                  <Link
-                    to="/my/budget"
-                    data-testid="portal-open-budget-link"
-                    className="w-full px-3.5 py-2 rounded-xl text-xs font-bold text-gray-700 hover:bg-rose-50 hover:text-[#D91B3E] transition flex items-center gap-2.5"
-                  >
-                    <Wallet className="w-4 h-4 text-[#D91B3E] shrink-0" />
-                    <span className="truncate">{language === 'ar' ? 'مدير الميزانية' : 'Budget Manager'}</span>
-                  </Link>
-
-                  <Link
                     to="/my/shopping-lists"
                     data-testid="portal-open-shopping-lists-link"
                     className="w-full px-3.5 py-2 rounded-xl text-xs font-bold text-gray-700 hover:bg-rose-50 hover:text-[#D91B3E] transition flex items-center gap-2.5"
                   >
                     <ShoppingBag className="w-4 h-4 text-[#D91B3E] shrink-0" />
                     <span className="truncate">{language === 'ar' ? 'سلال المشتريات' : 'Shopping Baskets'}</span>
-                  </Link>
-
-                  <Link
-                    to="/calculators"
-                    className="w-full px-3.5 py-2 rounded-xl text-xs font-bold text-gray-700 hover:bg-rose-50 hover:text-[#D91B3E] transition flex items-center gap-2.5"
-                  >
-                    <Calculator className="w-4 h-4 text-[#D91B3E] shrink-0" />
-                    <span className="truncate">{language === 'ar' ? 'الحاسبات الذكية' : 'Calculators'}</span>
                   </Link>
 
                   {isStaff && (
